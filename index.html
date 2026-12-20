@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Drealize</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header><div class="hd">
+<a class="logo" href="index.html"><img alt="Drealize" height="326" src="images/logo/drealize_logo_bl.png" width="815"/></a><a class="all-link" href="products.html">全商品</a>
+<label class="search"><span aria-hidden="true">⌕</span><input aria-label="製品を検索" disabled="" placeholder="製品を検索" title="今後実装予定" type="search"/></label>
+<button class="login" disabled="" title="今後実装予定" type="button">ログイン</button>
+</div></header>
+<main>
+<!-- トップバナー（クリックで製品ページへ） -->
+<div class="hero">
+<div class="track" id="hero">
+<a class="slide" href="products/item-07.html"><img alt="Exoverte モーフィングテール｜身体に、もうひとつの自由を。 製品ページへ" height="830" src="images/banners/top-exoverte.webp" width="1896"/></a>
+<a class="slide" href="products/item-03.html"><img alt="Unifold マルチフォームウェア｜一着に、いくつものかたちを。 製品ページへ" height="830" src="images/banners/top-unifold.webp" width="1895"/></a>
+<a class="slide" href="products/item-10.html"><img alt="Neoma 人工生命体育成キット｜人工生命体との共生を、もっと身近に。 製品ページへ" height="830" src="images/banners/top-neoma.webp" width="1896"/></a>
+</div>
+<button aria-label="前へ" class="arr l" data-hero="-1" type="button">◀</button>
+<button aria-label="次へ" class="arr r" data-hero="1" type="button">▶</button>
+</div>
+<div aria-label="バナーの切り替え" class="dots" id="hero-dots"></div>
+<!-- 新着 -->
+<section>
+<h2>新着<a href="new.html">すべて見る</a></h2>
+<div class="row">
+<div class="cards" id="new">
+<a class="card" href="products/item-03.html">
+<div class="im"><img alt="" loading="lazy" src="images/unifold/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">Unifold マルチフォームウェア</p>
+<p class="pr">¥29,800</p>
+</a>
+<a class="card" href="products/item-08.html">
+<div class="im"><img alt="" loading="lazy" src="images/atmos/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">Atmos 局所気象ジェネレーター</p>
+<p class="pr">¥49,800</p>
+</a>
+<a class="card" href="products/item-14.html">
+<div class="im"><img alt="" loading="lazy" src="images/anynote/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">AnyNote デジタル筆記リング</p>
+<p class="pr">¥19,800</p>
+</a>
+<a class="card" href="products/item-09.html">
+<div class="im"><img alt="" loading="lazy" src="images/swarm-cube/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">Swarm cube 群体型パーソナルロボット</p>
+<p class="pr">¥128,000</p>
+</a>
+<a class="card" href="products/item-15.html">
+<div class="im"><img alt="" loading="lazy" src="images/movit/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">ムービット モーションチップトイ</p>
+<p class="pr">¥3,980</p>
+</a>
+<a class="card" href="products/item-04.html">
+<div class="im"><img alt="" loading="lazy" src="images/iris-x/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">Iris X 視覚拡張コンタクトレンズ</p>
+<p class="pr">¥79,800</p>
+</a>
+<a class="card" href="products/item-11.html">
+<div class="im"><img alt="" loading="lazy" src="images/veil/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">Veil 流体パーティション</p>
+<p class="pr">¥498,000</p>
+</a>
+<a class="card" href="products/item-02.html">
+<div class="im"><img alt="" loading="lazy" src="images/palette-spoon/01.webp"/><span class="tag n">NEW</span></div>
+<p class="nm">パレットスプーン 味覚変換カトラリー</p>
+<p class="pr">¥12,800</p>
+</a>
+</div>
+<button aria-label="前へ" class="arr l" data-direction="-1" data-target="new" type="button">◀</button><button aria-label="次へ" class="arr r" data-target="new" type="button">▶</button>
+</div>
+</section>
+<!-- ランキング -->
+<section>
+<h2>ランキング<a href="rank.html">すべて見る</a></h2>
+<div class="row">
+<div class="cards" id="rank">
+<a class="card" href="products/item-07.html">
+<div class="im"><img alt="" loading="lazy" src="images/exoverte/01.webp"/><span class="tag">1位</span></div>
+<p class="nm">Exoverte モーフィングテール</p>
+<p class="pr">¥198,000</p>
+</a>
+<a class="card" href="products/item-01.html">
+<div class="im"><img alt="" loading="lazy" src="images/sunpocket/01.webp"/><span class="tag">2位</span></div>
+<p class="nm">SunPocket ポータブル太陽光</p>
+<p class="pr">¥19,800</p>
+</a>
+<a class="card" href="products/item-06.html">
+<div class="im"><img alt="" loading="lazy" src="images/cosight/01.webp"/><span class="tag">3位</span></div>
+<p class="nm">CoSight 視覚共有スマートグラス</p>
+<p class="pr">¥59,800</p>
+</a>
+<a class="card" href="products/item-10.html">
+<div class="im"><img alt="" loading="lazy" src="images/neoma/01.webp"/><span class="tag">4位</span></div>
+<p class="nm">Neoma 人工生命体育成キット</p>
+<p class="pr">¥39,800</p>
+</a>
+<a class="card" href="products/item-13.html">
+<div class="im"><img alt="" loading="lazy" src="images/alchemy/01.webp"/><span class="tag">5位</span></div>
+<p class="nm">Alchemy MS-300 素材合成機</p>
+<p class="pr">¥298,000</p>
+</a>
+<a class="card" href="products/item-12.html">
+<div class="im"><img alt="" loading="lazy" src="images/pave/01.webp"/><span class="tag">6位</span></div>
+<p class="nm">Pave 足場形成アタッチメント 充電ステーションセット</p>
+<p class="pr">¥128,000</p>
+</a>
+<a class="card" href="products/item-05.html">
+<div class="im"><img alt="" loading="lazy" src="images/addlimb/01.webp"/><span class="tag">7位</span></div>
+<p class="nm">Addlimb 神経接続型拡張アーム</p>
+<p class="pr">¥398,000</p>
+</a>
+<a class="card" href="products/item-15.html">
+<div class="im"><img alt="" loading="lazy" src="images/movit/01.webp"/><span class="tag">8位</span></div>
+<p class="nm">ムービット モーションチップトイ</p>
+<p class="pr">¥3,980</p>
+</a>
+</div>
+<button aria-label="前へ" class="arr l" data-direction="-1" data-target="rank" type="button">◀</button><button aria-label="次へ" class="arr r" data-target="rank" type="button">▶</button>
+</div>
+</section>
+<!-- 中古 -->
+<section>
+<h2>中古<a href="used.html">すべて見る</a></h2>
+<div class="row">
+<div class="cards" id="used">
+<a class="card" href="products/item-06.html?offer=used-06">
+<div class="im"><img alt="" loading="lazy" src="images/cosight/01.webp"/><span class="tag">中古</span></div>
+<p class="nm">CoSight 視覚共有スマートグラス</p>
+<p class="pr">¥49,000</p>
+<p class="was">新品価格 <s>¥59,800</s></p>
+<p class="cond">Aランク｜使用 3か月</p>
+</a>
+<a class="card" href="products/item-03.html?offer=used-03">
+<div class="im"><img alt="" loading="lazy" src="images/unifold/01.webp"/><span class="tag">中古</span></div>
+<p class="nm">Unifold マルチフォームウェア</p>
+<p class="pr">¥21,500</p>
+<p class="was">新品価格 <s>¥29,800</s></p>
+<p class="cond">Bランク｜使用 1年</p>
+</a>
+<a class="card" href="products/item-14.html?offer=used-14">
+<div class="im"><img alt="" loading="lazy" src="images/anynote/01.webp"/><span class="tag">中古</span></div>
+<p class="nm">AnyNote デジタル筆記リング</p>
+<p class="pr">¥15,800</p>
+<p class="was">新品価格 <s>¥19,800</s></p>
+<p class="cond">Aランク｜使用 4か月</p>
+</a>
+<a class="card" href="products/item-09.html?offer=used-09">
+<div class="im"><img alt="" loading="lazy" src="images/swarm-cube/01.webp"/><span class="tag">中古</span></div>
+<p class="nm">Swarm cube 群体型パーソナルロボット</p>
+<p class="pr">¥94,700</p>
+<p class="was">新品価格 <s>¥128,000</s></p>
+<p class="cond">Bランク｜使用 8か月</p>
+</a>
+<a class="card" href="products/item-13.html?offer=used-13">
+<div class="im"><img alt="" loading="lazy" src="images/alchemy/01.webp"/><span class="tag">中古</span></div>
+<p class="nm">Alchemy MS-300 素材合成機</p>
+<p class="pr">¥253,300</p>
+<p class="was">新品価格 <s>¥298,000</s></p>
+<p class="cond">Aランク｜使用 6か月</p>
+</a>
+<a class="card" href="products/item-01.html?offer=used-01">
+<div class="im"><img alt="" loading="lazy" src="images/sunpocket/01.webp"/><span class="tag">中古</span></div>
+<p class="nm">SunPocket ポータブル太陽光</p>
+<p class="pr">¥13,900</p>
+<p class="was">新品価格 <s>¥19,800</s></p>
+<p class="cond">Cランク｜使用 2年</p>
+</a>
+</div>
+<button aria-label="前へ" class="arr l" data-direction="-1" data-target="used" type="button">◀</button><button aria-label="次へ" class="arr r" data-target="used" type="button">▶</button>
+</div>
+</section>
+<!-- キャンペーン -->
+<section>
+<h2>キャンペーン</h2>
+<div class="banners">
+<a class="bn" href="campaign/dream-day.html"><img alt="Dream Day SALE 今季もセール開催！ セール会場へ" height="768" loading="lazy" src="images/banners/campaign-dream-day.webp" width="2048"/></a>
+<a class="bn" href="campaign/trade-in.html"><img alt="中古製品 買取価格アップキャンペーン キャンペーン詳細へ" height="768" loading="lazy" src="images/banners/campaign-trade-in.webp" width="2048"/></a>
+</div>
+</section>
+</main>
+<footer><div>
+<b>Drealize</b>
+<p>本サイトは、デザインフィクションの手法を用いた研究のための試作サイトです。掲載する製品・価格・キャンペーンはすべて架空のものです。</p>
+<p>© 2026 Drealize Project</p>
+</div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
